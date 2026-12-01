@@ -55,6 +55,15 @@
       "uuid": "^11.1.1"
     },
     "@tootallnate/once": "^2.0.1",
-    "webpack-dev-middleware": "^7.4.6"
+    "webpack-dev-middleware": "^7.4.6",
+    "cross-spawn": "^7.1.0",
+    "websocket-driver": "^0.8.0",
+    "http-proxy-middleware": "^2.0.12",
+    "jsdom": {
+      "ws": "^7.5.14"
+    },
+    "webpack-dev-server": {
+      "ws": "^8.23.0"
+    }
   }
 }
